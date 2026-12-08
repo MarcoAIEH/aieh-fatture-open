@@ -1,0 +1,9 @@
+# Dati reali: mai su GitHub
+data/
+lib/seed.local.mjs
+demo-dist/
+.vercel/
+.env*
+node_modules/
+.DS_Store
+archive/

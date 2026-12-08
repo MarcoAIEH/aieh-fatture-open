@@ -1,0 +1,16 @@
+{
+  "name": "aieh-fatture",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "description": "App locale (caso studio) per proforma, preventivi e fatture in regime forfettario. Nessun invio a SdI.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test/run.mjs && node test/mcp.mjs",
+    "mcp": "node mcp/server.mjs",
+    "build:demo": "node build-demo.mjs",
+    "importa": "node scripts/importa.mjs"
+  }
+}

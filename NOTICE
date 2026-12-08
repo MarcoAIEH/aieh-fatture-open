@@ -1,0 +1,16 @@
+AIEH Fatture
+Copyright 2026 Marco Basile (AI Excellence Hub)
+
+Questo prodotto è distribuito con licenza Apache 2.0 (vedi LICENSE).
+
+La licenza non concede diritti sui nomi e sui marchi "AI Excellence Hub", "AIEH"
+e "ICCVO" (sezione 6 della licenza).
+
+I file nella cartella xsd/ non sono coperti da questa licenza:
+- Schema_VFPR12_v1.2.3.xsd (e la copia .locale.xsd, modificata solo per puntare
+  allo schema di firma locale): schema FatturaPA pubblicato su fatturapa.gov.it
+- xmldsig-core-schema.xsd: schema XML Signature del W3C
+Restano dei rispettivi titolari, alle loro condizioni.
+
+Eventuali nomi di prodotti di terzi sono citati solo a scopo descrittivo.
+Nessuna affiliazione né approvazione.

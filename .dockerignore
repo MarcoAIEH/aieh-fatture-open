@@ -1,0 +1,9 @@
+# Dati reali e artefatti: mai nell'immagine
+data/
+lib/seed.local.mjs
+demo-dist/
+.vercel/
+.env*
+.git/
+node_modules/
+archive
